@@ -2573,3 +2573,14 @@ date,league,home,away,market,probability,core_probability,low,high,field_temp_c,
 2026-12-02,PD,FC Barcelona,Club Atlético de Madrid,1.5,0.8744,0.8744,0.8430,0.9000,,core 87.4 | form 90 | base 83,2026-11-26T16:40:56.606638+00:00,,,,
 2026-12-02,PL,Chelsea FC,Crystal Palace FC,1.5,0.8529,0.8529,0.8189,0.8810,,core 85.3 | form 92 | base 74,2026-11-28T15:19:12.505952+00:00,,,,
 2026-12-04,BL1,FC Bayern München,SC Paderborn 07,1.5,0.9046,0.9046,0.8775,0.9260,,core 90.5 | form 87 | base 96,2026-11-28T15:19:12.505952+00:00,,,,
+2026-11-29,SA,Udinese Calcio,ACF Fiorentina,3.5,0.6000,0.6000,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-02,PL,Liverpool FC,Sunderland AFC,3.5,0.6545,0.6545,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-02,PL,Hull City AFC,Nottingham Forest FC,3.5,0.6614,0.6614,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-02,PL,Manchester City FC,Leeds United FC,3.5,0.6340,0.6340,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-02,PL,Aston Villa FC,Everton FC,3.5,0.6477,0.6477,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-02,PL,Brentford FC,Arsenal FC,3.5,0.6545,0.6545,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-02,PL,Newcastle United FC,Manchester United FC,3.5,0.6591,0.6591,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-02,PL,AFC Bournemouth,Brighton & Hove Albion FC,3.5,0.6614,0.6614,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-03,PL,Tottenham Hotspur FC,Fulham FC,3.5,0.6889,0.6889,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-04,FL1,Toulouse FC,Paris Saint-Germain FC,3.5,0.6574,0.6574,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-04,PD,Deportivo Alavés,RCD Espanyol de Barcelona,3.5,0.6545,0.6545,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,,,,CORE2_UNDER35|UPCOMING
