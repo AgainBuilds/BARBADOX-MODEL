@@ -166,3 +166,8 @@ date,league,home,away,market,result,settled_at
 2026-11-24,CL,Manchester City FC,SSC Napoli,1.5,HIT,2026-11-25T17:02:45.043898+00:00
 2026-11-25,CL,FC Internazionale Milano,VfB Stuttgart,1.5,HIT,2026-11-26T16:43:51.483427+00:00
 2026-11-25,CL,Paris Saint-Germain FC,AS Roma,1.5,HIT,2026-11-26T16:43:51.483451+00:00
+2026-11-27,PD,Levante UD,Real Racing Club de Santander,1.5,HIT,2026-11-28T15:22:06.773918+00:00
+2026-11-27,FL1,Stade Brestois 29,Paris FC,3.5,HIT,2026-11-28T15:22:06.773938+00:00
+2026-11-27,SA,Venezia FC,Bologna FC 1909,3.5,HIT,2026-11-28T15:22:06.773945+00:00
+2026-11-27,PL,Nottingham Forest FC,Chelsea FC,3.5,MISS,2026-11-28T15:22:06.773950+00:00
+2026-11-28,PD,Real Betis Balompié,Rayo Vallecano de Madrid,3.5,HIT,2026-11-28T15:22:06.773956+00:00
