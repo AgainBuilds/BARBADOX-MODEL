@@ -1,6 +1,6 @@
 # BARBADOX XGBOOST OBSERVER
 
-Generated: 2026-11-27 08:38 UTC
+Generated: 2026-11-29 07:30 UTC
 Current season: 2026/2027
 
 ## DATA COVERAGE
@@ -9,11 +9,11 @@ Current season: 2026/2027
 - Core 2 historical settled selections: 984
 - Historical unique selections: 2249
 - Historical seasons found: 2024/2025, 2025/2026, 2026/2027
-- Current archive: Read 173 settled legs from slips_browser.csv.
-- Current-season settled slip legs: 173
-- Current-season slips represented: 45
-- Current OVER 1.5 legs: 128
-- Current UNDER 3.5 legs: 45
+- Current archive: Read 190 settled legs from slips_browser.csv.
+- Current-season settled slip legs: 190
+- Current-season slips represented: 51
+- Current OVER 1.5 legs: 144
+- Current UNDER 3.5 legs: 46
 - Current unrecognized-market legs: 0
 
 ## MARKET DEFINITIONS
@@ -37,14 +37,15 @@ Failures are separated according to the market attached to each individual leg.
 
 | Team | Settled legs | OVER 1.5 failed | UNDER 3.5 failed | Unknown-market failed | Total failed | Failed slips | Total failure rate |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Manchester City FC | 5 | 3 | 1 | 0 | 4 | 4 | 80.0% |
+| Manchester City FC | 8 | 3 | 1 | 0 | 4 | 4 | 50.0% |
 | Brighton & Hove Albion FC | 3 | 3 | 0 | 0 | 3 | 3 | 100.0% |
 | Cagliari Calcio | 4 | 1 | 2 | 0 | 3 | 3 | 75.0% |
-| Eintracht Frankfurt | 4 | 3 | 0 | 0 | 3 | 3 | 75.0% |
-| AS Roma | 5 | 0 | 3 | 0 | 3 | 3 | 60.0% |
+| Eintracht Frankfurt | 6 | 3 | 0 | 0 | 3 | 3 | 50.0% |
+| AS Roma | 7 | 0 | 3 | 0 | 3 | 3 | 42.9% |
 | Coventry City FC | 2 | 0 | 2 | 0 | 2 | 2 | 100.0% |
 | Paris FC | 2 | 0 | 2 | 0 | 2 | 2 | 100.0% |
 | Le Havre AC | 2 | 0 | 2 | 0 | 2 | 2 | 100.0% |
+| Hamburger SV | 3 | 2 | 0 | 0 | 2 | 2 | 66.7% |
 | ES Troyes AC | 4 | 0 | 2 | 0 | 2 | 2 | 50.0% |
 | Leeds United FC | 5 | 0 | 2 | 0 | 2 | 2 | 40.0% |
 | AS Monaco FC | 6 | 0 | 2 | 0 | 2 | 2 | 33.3% |
@@ -52,11 +53,10 @@ Failures are separated according to the market attached to each individual leg.
 | TSG 1899 Hoffenheim | 7 | 2 | 0 | 0 | 2 | 2 | 28.6% |
 | SV 07 Elversberg | 8 | 2 | 0 | 0 | 2 | 2 | 25.0% |
 | SC Freiburg | 10 | 2 | 0 | 0 | 2 | 2 | 20.0% |
+| FC Bayern München | 12 | 2 | 0 | 0 | 2 | 2 | 16.7% |
 | RC Deportivo La Coruña | 1 | 1 | 0 | 0 | 1 | 1 | 100.0% |
 | Sunderland AFC | 1 | 0 | 1 | 0 | 1 | 1 | 100.0% |
 | Sevilla FC | 1 | 0 | 1 | 0 | 1 | 1 | 100.0% |
-| Atalanta BC | 1 | 1 | 0 | 0 | 1 | 1 | 100.0% |
-| Hull City AFC | 2 | 0 | 1 | 0 | 1 | 1 | 50.0% |
 
 ## Current-season failed selections — market identification
 
@@ -91,6 +91,9 @@ Failures are separated according to the market attached to each individual leg.
 | 2026-11-21 | RC Strasbourg Alsace vs Stade Brestois 29 | OVER 1.5 | LOST | slip-757ab36258d7c4710ea8ae2f |
 | 2026-11-21 | SV 07 Elversberg vs SC Freiburg | OVER 1.5 | LOST | slip-12136507a6426e0cf305fd03 |
 | 2026-11-21 | SV 07 Elversberg vs SC Freiburg | OVER 1.5 | LOST | slip-22bad66429916b975a90b5f4 |
+| 2026-11-28 | Hamburger SV vs FC Bayern München | OVER 1.5 | LOST | slip-4cdf98ec5fa8c58341a8327e |
+| 2026-11-28 | Hamburger SV vs FC Bayern München | OVER 1.5 | LOST | slip-fcf7465c37ba43c9f195f826 |
+| 2026-11-28 | Málaga CF vs Athletic Club | UNDER 3.5 | LOST | slip-9845f750cb182131bdcb5c36 |
 
 ## Historical backtest team ranking
 
@@ -124,25 +127,25 @@ Failures are separated according to the market attached to each individual leg.
 | Team | Settled legs | Failed legs | Failed slips | Failure rate |
 |---|---:|---:|---:|---:|
 | Brighton & Hove Albion FC | 3 | 3 | 3 | 100.0% |
-| Eintracht Frankfurt | 4 | 3 | 3 | 75.0% |
-| Manchester City FC | 4 | 3 | 3 | 75.0% |
+| Eintracht Frankfurt | 6 | 3 | 3 | 50.0% |
+| Manchester City FC | 7 | 3 | 3 | 42.9% |
+| Hamburger SV | 3 | 2 | 2 | 66.7% |
 | TSG 1899 Hoffenheim | 7 | 2 | 2 | 28.6% |
 | SV 07 Elversberg | 8 | 2 | 2 | 25.0% |
 | SC Freiburg | 10 | 2 | 2 | 20.0% |
+| FC Bayern München | 12 | 2 | 2 | 16.7% |
 | RC Deportivo La Coruña | 1 | 1 | 1 | 100.0% |
 | Atalanta BC | 1 | 1 | 1 | 100.0% |
 | Rayo Vallecano de Madrid | 1 | 1 | 1 | 100.0% |
 | Stade Brestois 29 | 1 | 1 | 1 | 100.0% |
 | Cagliari Calcio | 2 | 1 | 1 | 50.0% |
 | RCD Espanyol de Barcelona | 3 | 1 | 1 | 33.3% |
-| VfB Stuttgart | 3 | 1 | 1 | 33.3% |
 | SV Werder Bremen | 3 | 1 | 1 | 33.3% |
 | Villarreal CF | 4 | 1 | 1 | 25.0% |
 | Frosinone Calcio | 4 | 1 | 1 | 25.0% |
 | Real Sociedad de Fútbol | 5 | 1 | 1 | 20.0% |
 | Borussia Dortmund | 5 | 1 | 1 | 20.0% |
 | Club Atlético de Madrid | 7 | 1 | 1 | 14.3% |
-| RC Strasbourg Alsace | 8 | 1 | 1 | 12.5% |
 
 ### UNDER 3.5
 
@@ -164,10 +167,10 @@ Failures are separated according to the market attached to each individual leg.
 | Manchester City FC | 1 | 1 | 1 | 100.0% |
 | Hull City AFC | 2 | 1 | 1 | 50.0% |
 | Getafe CF | 2 | 1 | 1 | 50.0% |
+| Athletic Club | 2 | 1 | 1 | 50.0% |
 | Everton FC | 3 | 1 | 1 | 33.3% |
+| Málaga CF | 3 | 1 | 1 | 33.3% |
 | Nottingham Forest FC | 5 | 1 | 1 | 20.0% |
-| Arsenal FC | 4 | 0 | 0 | 0.0% |
-| Juventus FC | 4 | 0 | 0 | 0.0% |
 
 ## HISTORICAL MARKET-SPECIFIC TEAM ANALYSIS
 
@@ -227,7 +230,6 @@ Failures are separated according to the market attached to each individual leg.
 
 | Team | Current failed slips | Current failed legs | Historical failures | Historical failure rate |
 |---|---:|---:|---:|---:|
-| Atalanta BC | 1 | 1 | 15 | 26.3% |
 | Cagliari Calcio | 3 | 3 | 14 | 23.3% |
 | Chelsea FC | 2 | 2 | 11 | 22.9% |
 | AS Roma | 3 | 3 | 15 | 27.8% |
@@ -247,11 +249,9 @@ Failures are separated according to the market attached to each individual leg.
 | Team | Current failed slips | Current failed legs | Historical failures | Historical failure rate |
 |---|---:|---:|---:|---:|
 | Manchester City FC | 3 | 3 | 8 | 20.0% |
-| RC Strasbourg Alsace | 1 | 1 | 8 | 19.0% |
 | Stade Brestois 29 | 1 | 1 | 7 | 17.9% |
 | SV Werder Bremen | 1 | 1 | 12 | 24.0% |
 | TSG 1899 Hoffenheim | 2 | 2 | 8 | 12.1% |
-| VfB Stuttgart | 1 | 1 | 10 | 17.2% |
 
 ### Exact fixture, date and market overlaps
 
@@ -269,7 +269,6 @@ Failures are separated according to the market attached to each individual leg.
 |---|---:|---:|---:|---:|
 | Cagliari Calcio | 2 | 2 | 9 | 18.4% |
 | Everton FC | 1 | 1 | 10 | 33.3% |
-| Juventus FC | 0 | 0 | 14 | 25.9% |
 | AS Roma | 3 | 3 | 13 | 27.1% |
 | SSC Napoli | 1 | 1 | 9 | 17.3% |
 
