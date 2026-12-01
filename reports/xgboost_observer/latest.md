@@ -1,6 +1,6 @@
 # BARBADOX XGBOOST OBSERVER
 
-Generated: 2026-11-29 07:30 UTC
+Generated: 2026-12-01 16:08 UTC
 Current season: 2026/2027
 
 ## DATA COVERAGE
@@ -293,7 +293,7 @@ Accuracy: 0.834
 Brier score: 0.144
 Baseline Brier score: 0.139
 Brier improvement: -0.006
-ROC-AUC: 0.520
+ROC-AUC: 0.518
 
 INTERPRETATION
 - Lower Brier score is better.
