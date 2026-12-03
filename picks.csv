@@ -2599,3 +2599,27 @@ date,league,home,away,market,probability,core_probability,low,high,field_temp_c,
 2026-12-08,CL,Aston Villa FC,Paris Saint-Germain FC,1.5,0.8695,0.8895,0.8401,0.9131,,core 88.9 | form 90 | base 87,2026-12-02T01:51:16.102140+00:00,,,,
 2026-12-08,CL,Manchester United FC,RB Leipzig,1.5,0.9238,0.9438,0.9042,0.9586,,core 94.4 | form 97 | base 90,2026-12-02T01:51:16.102140+00:00,,,,
 2026-12-09,CL,Borussia Dortmund,FC Internazionale Milano,1.5,0.8741,0.8941,0.8454,0.9171,,core 89.4 | form 90 | base 87,2026-12-03T06:47:16.651178+00:00,,,,
+2026-12-05,PL,Manchester United FC,Coventry City FC,3.5,0.6682,0.6682,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-05,PL,Leeds United FC,Ipswich Town FC,3.5,0.6340,0.6340,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-05,PL,AFC Bournemouth,Hull City AFC,3.5,0.6751,0.6751,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-05,PL,Aston Villa FC,Crystal Palace FC,3.5,0.6565,0.6565,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-05,PD,Rayo Vallecano de Madrid,Levante UD,3.5,0.6569,0.6569,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-05,FL1,Lille OSC,AJ Auxerre,3.5,0.6589,0.6589,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-05,PL,Nottingham Forest FC,Brighton & Hove Albion FC,3.5,0.6477,0.6477,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-05,FL1,AS Monaco FC,Angers SCO,3.5,0.6489,0.6489,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-05,FL1,RC Strasbourg Alsace,FC Lorient,3.5,0.6477,0.6477,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-05,SA,SSC Napoli,US Lecce,3.5,0.6477,0.6477,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-05,PL,Brentford FC,Manchester City FC,3.5,0.6751,0.6751,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-06,SA,Genoa CFC,Torino FC,3.5,0.6340,0.6340,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-06,PD,CA Osasuna,Elche CF,3.5,0.6545,0.6545,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-06,PL,Newcastle United FC,Sunderland AFC,3.5,0.6751,0.6751,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-06,PL,Everton FC,Fulham FC,3.5,0.6889,0.6889,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-06,FL1,ES Troyes AC,Olympique Lyonnais,3.5,0.6614,0.6614,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-06,PD,Athletic Club,Real Madrid CF,3.5,0.6589,0.6589,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-06,PL,Tottenham Hotspur FC,Arsenal FC,3.5,0.7235,0.7235,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-06,SA,Juventus FC,Udinese Calcio,3.5,0.6458,0.6458,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-06,PD,Getafe CF,Valencia CF,3.5,0.6477,0.6477,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-06,PD,Club Atlético de Madrid,Real Betis Balompié,3.5,0.6408,0.6408,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-07,SA,ACF Fiorentina,Cagliari Calcio,3.5,0.6530,0.6530,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-07,PD,Sevilla FC,Málaga CF,3.5,0.6536,0.6536,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-09,PD,Rayo Vallecano de Madrid,Athletic Club,3.5,0.6750,0.6750,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,,,,CORE2_UNDER35|UPCOMING
