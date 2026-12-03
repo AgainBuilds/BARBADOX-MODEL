@@ -2570,17 +2570,17 @@ date,league,home,away,market,probability,core_probability,low,high,field_temp_c,
 2026-11-30,SA,Cagliari Calcio,AC Milan,3.5,0.6000,0.6000,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-24T18:40:03.959986+00:00,0,1,HIT,CORE2_UNDER35|UPCOMING
 2026-11-30,PD,RCD Espanyol de Barcelona,Getafe CF,3.5,0.6408,0.6408,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-24T18:40:03.959986+00:00,0,0,HIT,CORE2_UNDER35|UPCOMING
 2026-12-01,PL,Coventry City FC,Ipswich Town FC,1.5,0.8853,0.8853,0.8553,0.9094,,core 88.5 | form 89 | base 76,2026-11-25T16:59:49.709852+00:00,2,0,HIT,
-2026-12-02,PD,FC Barcelona,Club Atlético de Madrid,1.5,0.8744,0.8744,0.8430,0.9000,,core 87.4 | form 90 | base 83,2026-11-26T16:40:56.606638+00:00,,,,
-2026-12-02,PL,Chelsea FC,Crystal Palace FC,1.5,0.8529,0.8529,0.8189,0.8810,,core 85.3 | form 92 | base 74,2026-11-28T15:19:12.505952+00:00,,,,
+2026-12-02,PD,FC Barcelona,Club Atlético de Madrid,1.5,0.8744,0.8744,0.8430,0.9000,,core 87.4 | form 90 | base 83,2026-11-26T16:40:56.606638+00:00,2,1,HIT,
+2026-12-02,PL,Chelsea FC,Crystal Palace FC,1.5,0.8529,0.8529,0.8189,0.8810,,core 85.3 | form 92 | base 74,2026-11-28T15:19:12.505952+00:00,2,1,HIT,
 2026-12-04,BL1,FC Bayern München,SC Paderborn 07,1.5,0.9046,0.9046,0.8775,0.9260,,core 90.5 | form 87 | base 96,2026-11-28T15:19:12.505952+00:00,,,,
 2026-11-29,SA,Udinese Calcio,ACF Fiorentina,3.5,0.6000,0.6000,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,1,0,HIT,CORE2_UNDER35|UPCOMING
-2026-12-02,PL,Liverpool FC,Sunderland AFC,3.5,0.6545,0.6545,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,,,,CORE2_UNDER35|UPCOMING
-2026-12-02,PL,Hull City AFC,Nottingham Forest FC,3.5,0.6614,0.6614,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,,,,CORE2_UNDER35|UPCOMING
-2026-12-02,PL,Manchester City FC,Leeds United FC,3.5,0.6340,0.6340,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,,,,CORE2_UNDER35|UPCOMING
-2026-12-02,PL,Aston Villa FC,Everton FC,3.5,0.6477,0.6477,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,,,,CORE2_UNDER35|UPCOMING
-2026-12-02,PL,Brentford FC,Arsenal FC,3.5,0.6545,0.6545,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,,,,CORE2_UNDER35|UPCOMING
-2026-12-02,PL,Newcastle United FC,Manchester United FC,3.5,0.6591,0.6591,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,,,,CORE2_UNDER35|UPCOMING
-2026-12-02,PL,AFC Bournemouth,Brighton & Hove Albion FC,3.5,0.6614,0.6614,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-02,PL,Liverpool FC,Sunderland AFC,3.5,0.6545,0.6545,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,2,1,HIT,CORE2_UNDER35|UPCOMING
+2026-12-02,PL,Hull City AFC,Nottingham Forest FC,3.5,0.6614,0.6614,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,1,1,HIT,CORE2_UNDER35|UPCOMING
+2026-12-02,PL,Manchester City FC,Leeds United FC,3.5,0.6340,0.6340,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,2,0,HIT,CORE2_UNDER35|UPCOMING
+2026-12-02,PL,Aston Villa FC,Everton FC,3.5,0.6477,0.6477,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,2,1,HIT,CORE2_UNDER35|UPCOMING
+2026-12-02,PL,Brentford FC,Arsenal FC,3.5,0.6545,0.6545,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,1,1,HIT,CORE2_UNDER35|UPCOMING
+2026-12-02,PL,Newcastle United FC,Manchester United FC,3.5,0.6591,0.6591,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,2,1,HIT,CORE2_UNDER35|UPCOMING
+2026-12-02,PL,AFC Bournemouth,Brighton & Hove Albion FC,3.5,0.6614,0.6614,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,0,0,HIT,CORE2_UNDER35|UPCOMING
 2026-12-03,PL,Tottenham Hotspur FC,Fulham FC,3.5,0.6889,0.6889,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,,,,CORE2_UNDER35|UPCOMING
 2026-12-04,FL1,Toulouse FC,Paris Saint-Germain FC,3.5,0.6574,0.6574,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,,,,CORE2_UNDER35|UPCOMING
 2026-12-04,PD,Deportivo Alavés,RCD Espanyol de Barcelona,3.5,0.6545,0.6545,,,,Core 2 Under 3.5 live (blue-adjusted),2026-11-28T20:36:36.211033+00:00,,,,CORE2_UNDER35|UPCOMING
@@ -2592,9 +2592,10 @@ date,league,home,away,market,probability,core_probability,low,high,field_temp_c,
 2026-12-05,SA,Frosinone Calcio,FC Internazionale Milano,1.5,0.9006,0.9006,0.8729,0.9226,,core 90.1 | form 92 | base 81,2026-11-29T15:21:35.576952+00:00,,,,
 2026-12-05,PD,Villarreal CF,Real Sociedad de Fútbol,1.5,0.8732,0.8732,0.8416,0.8989,,core 87.3 | form 88 | base 87,2026-11-29T15:21:35.576952+00:00,,,,
 2026-12-05,FL1,Paris FC,Le Mans FC,1.5,0.8518,0.8518,0.8176,0.8800,,core 85.2 | form 85 | base 81,2026-11-29T15:21:35.576952+00:00,,,,
-2026-12-02,PD,Real Sociedad de Fútbol,Real Madrid CF,1.5,0.8611,0.8611,0.8280,0.8882,,core 86.1 | form 87 | base 85,2026-11-30T18:51:44.810721+00:00,,,,
+2026-12-02,PD,Real Sociedad de Fútbol,Real Madrid CF,1.5,0.8611,0.8611,0.8280,0.8882,,core 86.1 | form 87 | base 85,2026-11-30T18:51:44.810721+00:00,0,4,HIT,
 2026-12-06,BL1,SV 07 Elversberg,VfB Stuttgart,1.5,0.9036,0.9036,0.8763,0.9251,,core 90.4 | form 86 | base 91,2026-11-30T18:51:44.810721+00:00,,,,
 2026-12-06,FL1,Olympique de Marseille,OGC Nice,1.5,0.8689,0.8689,0.8368,0.8951,,core 86.9 | form 87 | base 88,2026-11-30T18:51:44.810721+00:00,,,,
 2026-12-08,CL,FC Barcelona,Manchester City FC,1.5,0.9449,0.9649,0.9305,0.9752,,core 96.5 | form 99 | base 89,2026-12-02T01:51:16.102140+00:00,,,,
 2026-12-08,CL,Aston Villa FC,Paris Saint-Germain FC,1.5,0.8695,0.8895,0.8401,0.9131,,core 88.9 | form 90 | base 87,2026-12-02T01:51:16.102140+00:00,,,,
 2026-12-08,CL,Manchester United FC,RB Leipzig,1.5,0.9238,0.9438,0.9042,0.9586,,core 94.4 | form 97 | base 90,2026-12-02T01:51:16.102140+00:00,,,,
+2026-12-09,CL,Borussia Dortmund,FC Internazionale Milano,1.5,0.8741,0.8941,0.8454,0.9171,,core 89.4 | form 90 | base 87,2026-12-03T06:47:16.651178+00:00,,,,
