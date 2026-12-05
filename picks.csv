@@ -2631,3 +2631,13 @@ date,league,home,away,market,probability,core_probability,low,high,field_temp_c,
 2026-12-12,PD,Málaga CF,FC Barcelona,1.5,0.9596,0.9596,0.9437,0.9711,,core 96.0 | form 98 | base 84,2026-12-05T23:59:00.964076+00:00,,,,
 2026-12-12,BL1,Borussia Mönchengladbach,Eintracht Frankfurt,1.5,0.8867,0.8867,0.8569,0.9106,,core 88.7 | form 91 | base 85,2026-12-05T23:59:00.964076+00:00,,,,
 2026-12-12,PD,Real Betis Balompié,Real Racing Club de Santander,1.5,0.8961,0.8961,0.8677,0.9188,,core 89.6 | form 90 | base 77,2026-12-05T23:59:00.964076+00:00,,,,
+2026-12-11,PD,Elche CF,Sevilla FC,3.5,0.6499,0.6499,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-05T23:59:08.157581+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-12,PD,Levante UD,Deportivo Alavés,3.5,0.6559,0.6559,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-05T23:59:08.157581+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-12,SA,Cagliari Calcio,Venezia FC,3.5,0.6272,0.6272,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-05T23:59:08.157581+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-12,PL,Ipswich Town FC,Newcastle United FC,3.5,0.6794,0.6794,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-05T23:59:08.157581+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-12,PL,Liverpool FC,Leeds United FC,3.5,0.6820,0.6820,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-05T23:59:08.157581+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-12,PL,Fulham FC,Brentford FC,3.5,0.6614,0.6614,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-05T23:59:08.157581+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-12,PD,Villarreal CF,Rayo Vallecano de Madrid,3.5,0.6551,0.6551,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-05T23:59:08.157581+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-12,FL1,Paris Saint-Germain FC,Paris FC,3.5,0.6544,0.6544,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-05T23:59:08.157581+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-12,FL1,Stade Brestois 29,ES Troyes AC,3.5,0.6614,0.6614,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-05T23:59:08.157581+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-12,SA,Como 1907,Bologna FC 1909,3.5,0.6682,0.6682,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-05T23:59:08.157581+00:00,,,,CORE2_UNDER35|UPCOMING
