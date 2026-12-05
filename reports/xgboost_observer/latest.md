@@ -1,6 +1,6 @@
 # BARBADOX XGBOOST OBSERVER
 
-Generated: 2026-12-04 01:07 UTC
+Generated: 2026-12-05 07:50 UTC
 Current season: 2026/2027
 
 ## DATA COVERAGE
@@ -9,11 +9,11 @@ Current season: 2026/2027
 - Core 2 historical settled selections: 984
 - Historical unique selections: 2249
 - Historical seasons found: 2024/2025, 2025/2026, 2026/2027
-- Current archive: Read 210 settled legs from slips_browser.csv.
-- Current-season settled slip legs: 210
+- Current archive: Read 211 settled legs from slips_browser.csv.
+- Current-season settled slip legs: 211
 - Current-season slips represented: 53
 - Current OVER 1.5 legs: 158
-- Current UNDER 3.5 legs: 52
+- Current UNDER 3.5 legs: 53
 - Current unrecognized-market legs: 0
 
 ## MARKET DEFINITIONS
@@ -295,7 +295,7 @@ Accuracy: 0.834
 Brier score: 0.144
 Baseline Brier score: 0.139
 Brier improvement: -0.006
-ROC-AUC: 0.520
+ROC-AUC: 0.518
 
 INTERPRETATION
 - Lower Brier score is better.
