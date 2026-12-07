@@ -1,6 +1,6 @@
 # BARBADOX XGBOOST OBSERVER
 
-Generated: 2026-12-05 07:50 UTC
+Generated: 2026-12-07 08:18 UTC
 Current season: 2026/2027
 
 ## DATA COVERAGE
@@ -9,11 +9,11 @@ Current season: 2026/2027
 - Core 2 historical settled selections: 984
 - Historical unique selections: 2249
 - Historical seasons found: 2024/2025, 2025/2026, 2026/2027
-- Current archive: Read 211 settled legs from slips_browser.csv.
-- Current-season settled slip legs: 211
-- Current-season slips represented: 53
-- Current OVER 1.5 legs: 158
-- Current UNDER 3.5 legs: 53
+- Current archive: Read 227 settled legs from slips_browser.csv.
+- Current-season settled slip legs: 227
+- Current-season slips represented: 60
+- Current OVER 1.5 legs: 170
+- Current UNDER 3.5 legs: 57
 - Current unrecognized-market legs: 0
 
 ## MARKET DEFINITIONS
@@ -37,13 +37,15 @@ Failures are separated according to the market attached to each individual leg.
 
 | Team | Settled legs | OVER 1.5 failed | UNDER 3.5 failed | Unknown-market failed | Total failed | Failed slips | Total failure rate |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Manchester City FC | 8 | 3 | 1 | 0 | 4 | 4 | 50.0% |
+| Manchester City FC | 10 | 3 | 1 | 0 | 4 | 4 | 40.0% |
+| FC Bayern München | 14 | 4 | 0 | 0 | 4 | 4 | 28.6% |
 | Brighton & Hove Albion FC | 3 | 3 | 0 | 0 | 3 | 3 | 100.0% |
 | Cagliari Calcio | 4 | 1 | 2 | 0 | 3 | 3 | 75.0% |
 | Eintracht Frankfurt | 6 | 3 | 0 | 0 | 3 | 3 | 50.0% |
 | AS Roma | 9 | 0 | 3 | 0 | 3 | 3 | 33.3% |
 | Paris FC | 2 | 0 | 2 | 0 | 2 | 2 | 100.0% |
 | Le Havre AC | 2 | 0 | 2 | 0 | 2 | 2 | 100.0% |
+| SC Paderborn 07 | 2 | 2 | 0 | 0 | 2 | 2 | 100.0% |
 | Coventry City FC | 3 | 0 | 2 | 0 | 2 | 2 | 66.7% |
 | Hamburger SV | 3 | 2 | 0 | 0 | 2 | 2 | 66.7% |
 | ES Troyes AC | 4 | 0 | 2 | 0 | 2 | 2 | 50.0% |
@@ -51,11 +53,9 @@ Failures are separated according to the market attached to each individual leg.
 | AS Monaco FC | 6 | 0 | 2 | 0 | 2 | 2 | 33.3% |
 | Chelsea FC | 6 | 0 | 2 | 0 | 2 | 2 | 33.3% |
 | SV 07 Elversberg | 8 | 2 | 0 | 0 | 2 | 2 | 25.0% |
-| TSG 1899 Hoffenheim | 9 | 2 | 0 | 0 | 2 | 2 | 22.2% |
-| SC Freiburg | 12 | 2 | 0 | 0 | 2 | 2 | 16.7% |
-| FC Bayern München | 12 | 2 | 0 | 0 | 2 | 2 | 16.7% |
+| TSG 1899 Hoffenheim | 10 | 2 | 0 | 0 | 2 | 2 | 20.0% |
+| SC Freiburg | 13 | 2 | 0 | 0 | 2 | 2 | 15.4% |
 | Atalanta BC | 1 | 1 | 0 | 0 | 1 | 1 | 100.0% |
-| Hull City AFC | 2 | 0 | 1 | 0 | 1 | 1 | 50.0% |
 | Rayo Vallecano de Madrid | 2 | 1 | 0 | 0 | 1 | 1 | 50.0% |
 
 ## Current-season failed selections — market identification
@@ -94,6 +94,8 @@ Failures are separated according to the market attached to each individual leg.
 | 2026-11-28 | Hamburger SV vs FC Bayern München | OVER 1.5 | LOST | slip-4cdf98ec5fa8c58341a8327e |
 | 2026-11-28 | Hamburger SV vs FC Bayern München | OVER 1.5 | LOST | slip-fcf7465c37ba43c9f195f826 |
 | 2026-11-28 | Málaga CF vs Athletic Club | UNDER 3.5 | LOST | slip-9845f750cb182131bdcb5c36 |
+| 2026-12-04 | FC Bayern München vs SC Paderborn 07 | OVER 1.5 | LOST | slip-ecf1965755672a1d4fd7fedb |
+| 2026-12-04 | FC Bayern München vs SC Paderborn 07 | OVER 1.5 | LOST | slip-79f1fc58d9e3167caee1c316 |
 
 ## Historical backtest team ranking
 
@@ -126,25 +128,25 @@ Failures are separated according to the market attached to each individual leg.
 
 | Team | Settled legs | Failed legs | Failed slips | Failure rate |
 |---|---:|---:|---:|---:|
+| FC Bayern München | 14 | 4 | 4 | 28.6% |
 | Brighton & Hove Albion FC | 3 | 3 | 3 | 100.0% |
 | Eintracht Frankfurt | 6 | 3 | 3 | 50.0% |
 | Manchester City FC | 7 | 3 | 3 | 42.9% |
+| SC Paderborn 07 | 2 | 2 | 2 | 100.0% |
 | Hamburger SV | 3 | 2 | 2 | 66.7% |
 | SV 07 Elversberg | 8 | 2 | 2 | 25.0% |
-| TSG 1899 Hoffenheim | 9 | 2 | 2 | 22.2% |
-| SC Freiburg | 12 | 2 | 2 | 16.7% |
-| FC Bayern München | 12 | 2 | 2 | 16.7% |
+| TSG 1899 Hoffenheim | 10 | 2 | 2 | 20.0% |
+| SC Freiburg | 13 | 2 | 2 | 15.4% |
 | Atalanta BC | 1 | 1 | 1 | 100.0% |
 | Rayo Vallecano de Madrid | 1 | 1 | 1 | 100.0% |
 | Stade Brestois 29 | 1 | 1 | 1 | 100.0% |
 | Cagliari Calcio | 2 | 1 | 1 | 50.0% |
 | RCD Espanyol de Barcelona | 3 | 1 | 1 | 33.3% |
-| RC Deportivo La Coruña | 3 | 1 | 1 | 33.3% |
 | SV Werder Bremen | 3 | 1 | 1 | 33.3% |
-| Villarreal CF | 4 | 1 | 1 | 25.0% |
-| Frosinone Calcio | 4 | 1 | 1 | 25.0% |
 | Borussia Dortmund | 5 | 1 | 1 | 20.0% |
-| Real Sociedad de Fútbol | 7 | 1 | 1 | 14.3% |
+| RC Deportivo La Coruña | 5 | 1 | 1 | 20.0% |
+| Villarreal CF | 6 | 1 | 1 | 16.7% |
+| Frosinone Calcio | 6 | 1 | 1 | 16.7% |
 | VfB Stuttgart | 7 | 1 | 1 | 14.3% |
 
 ### UNDER 3.5
@@ -163,12 +165,12 @@ Failures are separated according to the market attached to each individual leg.
 | SSC Napoli | 1 | 1 | 1 | 100.0% |
 | Ipswich Town FC | 1 | 1 | 1 | 100.0% |
 | Sevilla FC | 1 | 1 | 1 | 100.0% |
-| Manchester City FC | 1 | 1 | 1 | 100.0% |
-| Hull City AFC | 2 | 1 | 1 | 50.0% |
 | Getafe CF | 2 | 1 | 1 | 50.0% |
 | Athletic Club | 2 | 1 | 1 | 50.0% |
 | Sunderland AFC | 3 | 1 | 1 | 33.3% |
+| Manchester City FC | 3 | 1 | 1 | 33.3% |
 | Málaga CF | 3 | 1 | 1 | 33.3% |
+| Hull City AFC | 4 | 1 | 1 | 25.0% |
 | Everton FC | 5 | 1 | 1 | 20.0% |
 | Nottingham Forest FC | 5 | 1 | 1 | 20.0% |
 
@@ -295,7 +297,7 @@ Accuracy: 0.834
 Brier score: 0.144
 Baseline Brier score: 0.139
 Brier improvement: -0.006
-ROC-AUC: 0.518
+ROC-AUC: 0.520
 
 INTERPRETATION
 - Lower Brier score is better.
