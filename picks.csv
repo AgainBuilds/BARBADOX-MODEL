@@ -2624,14 +2624,14 @@ date,league,home,away,market,probability,core_probability,low,high,field_temp_c,
 2026-12-07,PD,Sevilla FC,Málaga CF,3.5,0.6536,0.6536,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,6,1,MISS,CORE2_UNDER35|UPCOMING
 2026-12-09,PD,Rayo Vallecano de Madrid,Athletic Club,3.5,0.6750,0.6750,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-03T09:10:29.030905+00:00,0,5,MISS,CORE2_UNDER35|UPCOMING
 2026-12-06,SA,SS Lazio,Atalanta BC,3.5,0.6000,0.6000,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-04T12:56:51.830248+00:00,2,2,MISS,CORE2_UNDER35|UPCOMING
-2026-12-11,SA,Udinese Calcio,Frosinone Calcio,1.5,0.8538,0.8538,0.8199,0.8818,,core 85.4 | form 89 | base 65,2026-12-05T23:59:00.964076+00:00,,,,
+2026-12-11,SA,Udinese Calcio,Frosinone Calcio,1.5,0.8538,0.8538,0.8199,0.8818,,core 85.4 | form 89 | base 65,2026-12-05T23:59:00.964076+00:00,2,3,HIT,
 2026-12-12,BL1,Borussia Dortmund,FC Augsburg,1.5,0.8589,0.8589,0.8256,0.8863,,core 85.9 | form 87 | base 83,2026-12-05T23:59:00.964076+00:00,,,,
 2026-12-12,BL1,1. FC Köln,RB Leipzig,1.5,0.8584,0.8584,0.8250,0.8858,,core 85.8 | form 86 | base 85,2026-12-05T23:59:00.964076+00:00,,,,
 2026-12-12,PL,Manchester City FC,Chelsea FC,1.5,0.8564,0.8564,0.8228,0.8841,,core 85.6 | form 87 | base 83,2026-12-05T23:59:00.964076+00:00,,,,
 2026-12-12,PD,Málaga CF,FC Barcelona,1.5,0.9596,0.9596,0.9437,0.9711,,core 96.0 | form 98 | base 84,2026-12-05T23:59:00.964076+00:00,,,,
 2026-12-12,BL1,Borussia Mönchengladbach,Eintracht Frankfurt,1.5,0.8867,0.8867,0.8569,0.9106,,core 88.7 | form 91 | base 85,2026-12-05T23:59:00.964076+00:00,,,,
 2026-12-12,PD,Real Betis Balompié,Real Racing Club de Santander,1.5,0.8961,0.8961,0.8677,0.9188,,core 89.6 | form 90 | base 77,2026-12-05T23:59:00.964076+00:00,,,,
-2026-12-11,PD,Elche CF,Sevilla FC,3.5,0.6499,0.6499,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-05T23:59:08.157581+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-11,PD,Elche CF,Sevilla FC,3.5,0.6499,0.6499,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-05T23:59:08.157581+00:00,0,0,HIT,CORE2_UNDER35|UPCOMING
 2026-12-12,PD,Levante UD,Deportivo Alavés,3.5,0.6559,0.6559,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-05T23:59:08.157581+00:00,,,,CORE2_UNDER35|UPCOMING
 2026-12-12,SA,Cagliari Calcio,Venezia FC,3.5,0.6272,0.6272,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-05T23:59:08.157581+00:00,,,,CORE2_UNDER35|UPCOMING
 2026-12-12,PL,Ipswich Town FC,Newcastle United FC,3.5,0.6794,0.6794,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-05T23:59:08.157581+00:00,,,,CORE2_UNDER35|UPCOMING
@@ -2649,7 +2649,7 @@ date,league,home,away,market,probability,core_probability,low,high,field_temp_c,
 2026-12-13,BL1,SV Werder Bremen,Bayer 04 Leverkusen,1.5,0.8827,0.8827,0.8524,0.9072,,core 88.3 | form 92 | base 82,2026-12-07T18:55:02.067785+00:00,,,,
 2026-12-13,PD,Real Madrid CF,CA Osasuna,1.5,0.8650,0.8650,0.8323,0.8917,,core 86.5 | form 92 | base 74,2026-12-07T18:55:02.067785+00:00,,,,
 2026-12-14,SA,Juventus FC,AC Monza,1.5,0.8857,0.8857,0.8558,0.9098,,core 88.6 | form 89 | base 74,2026-12-08T17:57:58.509184+00:00,,,,
-2026-12-11,FL1,AJ Auxerre,Toulouse FC,3.5,0.6472,0.6472,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-08T21:15:21.303278+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-11,FL1,AJ Auxerre,Toulouse FC,3.5,0.6472,0.6472,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-08T21:15:21.303278+00:00,1,1,HIT,CORE2_UNDER35|UPCOMING
 2026-12-12,FL1,OGC Nice,Racing Club de Lens,3.5,0.6475,0.6475,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-08T21:15:21.303278+00:00,,,,CORE2_UNDER35|UPCOMING
 2026-12-12,FL1,Le Havre AC,Le Mans FC,3.5,0.6540,0.6540,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-08T21:15:21.303278+00:00,,,,CORE2_UNDER35|UPCOMING
 2026-12-13,PD,Club Atlético de Madrid,Valencia CF,3.5,0.6488,0.6488,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-08T21:15:21.303278+00:00,,,,CORE2_UNDER35|UPCOMING
@@ -2664,3 +2664,5 @@ date,league,home,away,market,probability,core_probability,low,high,field_temp_c,
 2026-12-13,SA,SSC Napoli,AC Milan,3.5,0.6568,0.6568,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-08T21:15:21.303278+00:00,,,,CORE2_UNDER35|UPCOMING
 2026-12-14,PL,Hull City AFC,Tottenham Hotspur FC,3.5,0.7374,0.7374,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-08T21:15:21.303278+00:00,,,,CORE2_UNDER35|UPCOMING
 2026-12-14,PD,RCD Espanyol de Barcelona,RC Celta de Vigo,3.5,0.6889,0.6889,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-08T21:15:21.303278+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-18,BL1,FC Bayern München,SV Werder Bremen,1.5,0.9229,0.9229,0.8989,0.9414,,core 92.3 | form 90 | base 94,2026-12-11T23:08:33.701891+00:00,,,,
+2026-12-18,SA,US Lecce,FC Internazionale Milano,1.5,0.8847,0.8847,0.8546,0.9089,,core 88.5 | form 94 | base 74,2026-12-11T23:08:33.701891+00:00,,,,
