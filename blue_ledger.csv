@@ -295,3 +295,6 @@ date,league,home,away,market,result,settled_at
 2026-12-13,PL,Coventry City FC,Aston Villa FC,3.5,MISS,2026-12-15T01:13:52.968764+00:00
 2026-12-13,FL1,Olympique Lyonnais,Olympique de Marseille,3.5,HIT,2026-12-15T01:13:52.968770+00:00
 2026-12-13,SA,SSC Napoli,AC Milan,3.5,HIT,2026-12-15T01:13:52.968772+00:00
+2026-12-14,SA,Juventus FC,AC Monza,1.5,HIT,2026-12-16T02:09:48.296177+00:00
+2026-12-14,PL,Hull City AFC,Tottenham Hotspur FC,3.5,HIT,2026-12-16T02:09:48.296245+00:00
+2026-12-14,PD,RCD Espanyol de Barcelona,RC Celta de Vigo,3.5,HIT,2026-12-16T02:09:48.296253+00:00
