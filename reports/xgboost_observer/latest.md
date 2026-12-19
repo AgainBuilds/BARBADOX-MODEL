@@ -1,6 +1,6 @@
 # BARBADOX XGBOOST OBSERVER
 
-Generated: 2026-12-17 05:55 UTC
+Generated: 2026-12-19 05:15 UTC
 Current season: 2026/2027
 
 ## DATA COVERAGE
