@@ -2664,8 +2664,8 @@ date,league,home,away,market,probability,core_probability,low,high,field_temp_c,
 2026-12-13,SA,SSC Napoli,AC Milan,3.5,0.6568,0.6568,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-08T21:15:21.303278+00:00,1,1,HIT,CORE2_UNDER35|UPCOMING
 2026-12-14,PL,Hull City AFC,Tottenham Hotspur FC,3.5,0.7374,0.7374,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-08T21:15:21.303278+00:00,2,0,HIT,CORE2_UNDER35|UPCOMING
 2026-12-14,PD,RCD Espanyol de Barcelona,RC Celta de Vigo,3.5,0.6889,0.6889,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-08T21:15:21.303278+00:00,1,1,HIT,CORE2_UNDER35|UPCOMING
-2026-12-18,BL1,FC Bayern München,SV Werder Bremen,1.5,0.9229,0.9229,0.8989,0.9414,,core 92.3 | form 90 | base 94,2026-12-11T23:08:33.701891+00:00,,,,
-2026-12-18,SA,US Lecce,FC Internazionale Milano,1.5,0.8847,0.8847,0.8546,0.9089,,core 88.5 | form 94 | base 74,2026-12-11T23:08:33.701891+00:00,,,,
+2026-12-18,BL1,FC Bayern München,SV Werder Bremen,1.5,0.9229,0.9229,0.8989,0.9414,,core 92.3 | form 90 | base 94,2026-12-11T23:08:33.701891+00:00,2,0,HIT,
+2026-12-18,SA,US Lecce,FC Internazionale Milano,1.5,0.8847,0.8847,0.8546,0.9089,,core 88.5 | form 94 | base 74,2026-12-11T23:08:33.701891+00:00,1,5,HIT,
 2026-12-19,PD,Sevilla FC,Real Racing Club de Santander,1.5,0.8812,0.8812,0.8507,0.9059,,core 88.1 | form 90 | base 74,2026-12-13T21:11:15.261249+00:00,,,,
 2026-12-19,BL1,SV 07 Elversberg,Hamburger SV,1.5,0.8918,0.8918,0.8627,0.9150,,core 89.2 | form 91 | base 77,2026-12-13T21:11:15.261249+00:00,,,,
 2026-12-19,BL1,Bayer 04 Leverkusen,Eintracht Frankfurt,1.5,0.9170,0.9170,0.8921,0.9365,,core 91.7 | form 92 | base 91,2026-12-13T21:11:15.261249+00:00,,,,
