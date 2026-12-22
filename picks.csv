@@ -2672,7 +2672,7 @@ date,league,home,away,market,probability,core_probability,low,high,field_temp_c,
 2026-12-19,PD,FC Barcelona,Real Sociedad de Fútbol,1.5,0.9652,0.9652,0.9508,0.9754,,core 96.5 | form 99 | base 88,2026-12-13T21:11:15.261249+00:00,3,0,HIT,
 2026-12-20,PL,Brighton & Hove Albion FC,Ipswich Town FC,1.5,0.8640,0.8640,0.8312,0.8908,,core 86.4 | form 86 | base 77,2026-12-15T01:10:58.479111+00:00,4,0,HIT,
 2026-12-20,BL1,SC Freiburg,VfB Stuttgart,1.5,0.8792,0.8792,0.8483,0.9041,,core 87.9 | form 87 | base 89,2026-12-15T01:10:58.479111+00:00,2,1,HIT,
-2026-12-21,PL,Chelsea FC,Aston Villa FC,1.5,0.9346,0.9346,0.9130,0.9511,,core 93.5 | form 93 | base 77,2026-12-15T01:10:58.479111+00:00,,,,
+2026-12-21,PL,Chelsea FC,Aston Villa FC,1.5,0.9346,0.9346,0.9130,0.9511,,core 93.5 | form 93 | base 77,2026-12-15T01:10:58.479111+00:00,0,2,HIT,
 2026-12-27,PL,Coventry City FC,Chelsea FC,1.5,0.8947,0.8947,0.8661,0.9176,,core 89.5 | form 91 | base 80,2026-12-21T14:45:05.052294+00:00,,,,
 2026-12-26,PL,Aston Villa FC,Leeds United FC,3.5,0.6682,0.6682,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-22T00:11:13.531347+00:00,,,,CORE2_UNDER35|UPCOMING
 2026-12-26,PL,Everton FC,Sunderland AFC,3.5,0.6751,0.6751,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-22T00:11:13.531347+00:00,,,,CORE2_UNDER35|UPCOMING
