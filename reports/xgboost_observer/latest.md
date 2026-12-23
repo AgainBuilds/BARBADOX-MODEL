@@ -1,6 +1,6 @@
 # BARBADOX XGBOOST OBSERVER
 
-Generated: 2026-12-21 05:44 UTC
+Generated: 2026-12-23 06:03 UTC
 Current season: 2026/2027
 
 ## DATA COVERAGE
@@ -9,10 +9,10 @@ Current season: 2026/2027
 - Core 2 historical settled selections: 984
 - Historical unique selections: 2249
 - Historical seasons found: 2024/2025, 2025/2026, 2026/2027
-- Current archive: Read 234 settled legs from slips_browser.csv.
-- Current-season settled slip legs: 234
+- Current archive: Read 240 settled legs from slips_browser.csv.
+- Current-season settled slip legs: 240
 - Current-season slips represented: 60
-- Current OVER 1.5 legs: 174
+- Current OVER 1.5 legs: 180
 - Current UNDER 3.5 legs: 60
 - Current unrecognized-market legs: 0
 
@@ -37,7 +37,7 @@ Failures are separated according to the market attached to each individual leg.
 
 | Team | Settled legs | OVER 1.5 failed | UNDER 3.5 failed | Unknown-market failed | Total failed | Failed slips | Total failure rate |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Manchester City FC | 10 | 3 | 1 | 0 | 4 | 4 | 40.0% |
+| Manchester City FC | 11 | 3 | 1 | 0 | 4 | 4 | 36.4% |
 | FC Bayern München | 14 | 4 | 0 | 0 | 4 | 4 | 28.6% |
 | Brighton & Hove Albion FC | 3 | 3 | 0 | 0 | 3 | 3 | 100.0% |
 | Cagliari Calcio | 4 | 1 | 2 | 0 | 3 | 3 | 75.0% |
@@ -135,7 +135,7 @@ Failures are separated according to the market attached to each individual leg.
 | FC Bayern München | 14 | 4 | 4 | 28.6% |
 | Brighton & Hove Albion FC | 3 | 3 | 3 | 100.0% |
 | Eintracht Frankfurt | 6 | 3 | 3 | 50.0% |
-| Manchester City FC | 7 | 3 | 3 | 42.9% |
+| Manchester City FC | 8 | 3 | 3 | 37.5% |
 | SC Paderborn 07 | 2 | 2 | 2 | 100.0% |
 | Hamburger SV | 3 | 2 | 2 | 66.7% |
 | OGC Nice | 5 | 2 | 2 | 40.0% |
@@ -149,9 +149,9 @@ Failures are separated according to the market attached to each individual leg.
 | Cagliari Calcio | 2 | 1 | 1 | 50.0% |
 | RCD Espanyol de Barcelona | 3 | 1 | 1 | 33.3% |
 | SV Werder Bremen | 3 | 1 | 1 | 33.3% |
-| Borussia Dortmund | 5 | 1 | 1 | 20.0% |
 | RC Deportivo La Coruña | 5 | 1 | 1 | 20.0% |
 | Villarreal CF | 6 | 1 | 1 | 16.7% |
+| Frosinone Calcio | 6 | 1 | 1 | 16.7% |
 
 ### UNDER 3.5
 
@@ -301,7 +301,7 @@ Accuracy: 0.834
 Brier score: 0.144
 Baseline Brier score: 0.139
 Brier improvement: -0.006
-ROC-AUC: 0.520
+ROC-AUC: 0.518
 
 INTERPRETATION
 - Lower Brier score is better.
