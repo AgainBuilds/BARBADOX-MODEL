@@ -2683,3 +2683,5 @@ date,league,home,away,market,probability,core_probability,low,high,field_temp_c,
 2026-12-26,PL,Newcastle United FC,Manchester City FC,3.5,0.6272,0.6272,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-22T00:11:13.531347+00:00,,,,CORE2_UNDER35|UPCOMING
 2026-12-27,PL,Manchester United FC,Nottingham Forest FC,3.5,0.6800,0.6800,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-22T00:11:13.531347+00:00,,,,CORE2_UNDER35|UPCOMING
 2026-12-27,PL,Crystal Palace FC,Arsenal FC,3.5,0.6408,0.6408,,,,Core 2 Under 3.5 live (blue-adjusted),2026-12-22T00:11:13.531347+00:00,,,,CORE2_UNDER35|UPCOMING
+2026-12-30,PL,Crystal Palace FC,AFC Bournemouth,1.5,0.8654,0.8654,0.8329,0.8921,,core 86.5 | form 91 | base 74,2026-12-24T13:35:10.961931+00:00,,,,
+2026-12-30,PL,Ipswich Town FC,Chelsea FC,1.5,0.8640,0.8640,0.8313,0.8908,,core 86.4 | form 88 | base 80,2026-12-24T13:35:10.961931+00:00,,,,
